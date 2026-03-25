@@ -1,0 +1,4 @@
+*.dat
+*.txt
+*.md
+!requirements.txt
